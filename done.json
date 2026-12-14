@@ -1,5 +1,5 @@
 {
- "갱신": "2026-12-14T09:47:02.419Z",
+ "갱신": "2026-12-14T09:47:24.979Z",
  "my": [
   "U000000",
   "U885153",
@@ -64,7 +64,8 @@
   "U930340",
   "J944696",
   "J942357",
-  "J961351"
+  "J961351",
+  "J947127"
  ],
  "jim": [
   "U885153",
@@ -198,6 +199,7 @@
   "U930340": "https://cafe.naver.com/ca-fe/cafes/11298080/articles/271",
   "J944696": "https://cafe.naver.com/ca-fe/cafes/11298080/articles/272",
   "J942357": "https://cafe.naver.com/ca-fe/cafes/11298080/articles/273",
-  "J961351": "https://cafe.naver.com/ca-fe/cafes/11298080/articles/274"
+  "J961351": "https://cafe.naver.com/ca-fe/cafes/11298080/articles/274",
+  "J947127": "https://cafe.naver.com/ca-fe/cafes/11298080/articles/275"
  }
 }
